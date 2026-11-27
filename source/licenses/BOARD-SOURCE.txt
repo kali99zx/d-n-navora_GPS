@@ -1,0 +1,4 @@
+Các file cấu hình pin, variant, phân vùng và board JSON lấy từ cổng ES3C28P của checkout Bruce.
+Giữ kèm giấy phép AGPL-3.0 của checkout gốc cho các file này.
+Font: Noto Sans, SIL OFL 1.1; xem NotoSans-OFL.txt.
+Dữ liệu SD: © OpenStreetMap contributors, ODbL 1.0; xem lam-dong-20km.json.

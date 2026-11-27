@@ -1,0 +1,22 @@
+{
+  "center": [
+    11.6862222222,
+    108.3364722222
+  ],
+  "radius_m": 20000,
+  "bytes": 4548718,
+  "segments": 192465,
+  "places": 514,
+  "nodes": 106028,
+  "arcs": 215477,
+  "road_names": 190,
+  "turn_pairs": 0,
+  "unsupported_turn_relations": {},
+  "format": "NVM1 v1, little-endian; record layout in tools/build_offline_map.py",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "copyright": "https://www.openstreetmap.org/copyright",
+  "source": "https://download.geofabrik.de/asia/vietnam.html",
+  "snapshot_utc": "2026-11-18T21:21:02Z",
+  "sha256": "699615190bae25e9cb3cc4b05810bb3a58e88f4366976400cb8c404d313096f0"
+}

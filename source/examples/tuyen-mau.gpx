@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Trần Tiên" xmlns="http://www.topografix.com/GPX/1/1">
+  <rte>
+    <name>Tuyến mẫu Buôn Ma Thuột</name>
+    <rtept lat="12.6819500" lon="108.0444000"><name>Nguyễn Tất Thành</name></rtept>
+    <rtept lat="12.6825200" lon="108.0451200"><name>Phan Chu Trinh</name></rtept>
+    <rtept lat="12.6832100" lon="108.0460300"><name>Lê Duẩn</name></rtept>
+    <rtept lat="12.6840000" lon="108.0467000"><name>Điểm đến</name></rtept>
+  </rte>
+</gpx>

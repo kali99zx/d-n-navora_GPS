@@ -44,6 +44,9 @@ Các hình dưới đây là ảnh thực tế/giao diện đã được đính 
   <img src="https://github.com/user-attachments/assets/b17f6fb7-6152-4cea-9e39-9a4f087b9c36" alt="NAVORA GPS — ảnh thiết bị thực tế 2" width="32%" />
   <img src="https://github.com/user-attachments/assets/cada7acb-e66b-4391-9bdb-6d0550f7e932" alt="NAVORA GPS — ảnh giao diện và bản đồ" width="32%" />
 </p>
+<img width="1075" height="2460" alt="1795804144741_350647220014190883_g5672213831690858825_c1c487fe2dd93608d36fc95b6ef09d83" src="https://github.com/user-attachments/assets/3fccc32c-f6f7-4cbc-bb62-e2afe3f529d4" />
+<img width="960" height="1280" alt="1795109731133_350647220014190883_2603537348348726751_13a8c374dbef268cf6c0e31d9b79d848" src="https://github.com/user-attachments/assets/dc2b96a8-ca3d-4633-890a-374a5016f43f" />
+<img width="474" height="549" alt="Screenshot 2026-12-05 093330" src="https://github.com/user-attachments/assets/52cca958-7a24-484f-836a-c5d0ea3ff52b" />
 
 ## Phần cứng mục tiêu
 
